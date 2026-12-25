@@ -169,7 +169,10 @@ According to Sarah Benali, the customer support lead, the reason for each custom
 
 According to David Morel, the financial controller, limited number of staff clerks on duty and the twice a week instead of single running of the payment files further slows down the refunds process.
 
-According to Ine's Fabre, the E-commerce product manager, her existing workload is heavily influenced by the upcoming mobile app launch leaves little or no room for accommodating a portal. 
+According to Ine's Fabre, the E-commerce product manager, her existing workload is heavily influenced by the upcoming mobile app launch and leaves little or no room for accommodating a portal. 
+
+THE CONFLICTS:
+As highlighted by Ine's Fabre, every department in the company ranging from finance to operations to product management all seem to do a good job of processing refunds for returned parcels. However, the fact that no single team owns or oversees the whole refunds process from start to finish makes customers wait longer than necessary.
 
 
 
