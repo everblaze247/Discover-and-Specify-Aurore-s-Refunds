@@ -165,7 +165,11 @@ According to Yann Le Goff, the Lyon warehouse manager, one constraint to faster 
 
 Also, Yann Le Goff mentioned that customer omitted details such as box contents and reason for its return makes the work of returned parcel inspection harder than it ought to be, thereby leading to more holds.
 
+According to Sarah Benali, the customer support lead, the reason for each customer contact call is not always recorded by the supprt team, especially during peak periods, thereby leaving out vital information.
 
+According to David Morel, the financial controller, limited number of staff clerks on duty and the twice a week instead of single running of the payment files further slows down the refunds process.
+
+According to Ine's Fabre, the E-commerce product manager, her  existing workload influenced heavily by the upcoming mobile app launch leaves little or no room for accommodating a portal. 
 
 
 
