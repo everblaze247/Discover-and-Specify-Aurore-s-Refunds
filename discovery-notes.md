@@ -178,7 +178,7 @@ The customer support lead wishes that every refund should be paid the day the pa
 
 The operations director wishes to stop growing the customer support line due to burgeoning costs whereas the customer support lead would like more support staff to cope with increased calls during peak periods.
 
-
+The operations director is concerned about keeping any proposed project costs within budgetary limits but the warehouse manager at Lyon is advocating for the hiring of additional temporary staff during peak periods and increasing the staff headcount at Lille by at least one to cope with increased volume.
 
 
 
