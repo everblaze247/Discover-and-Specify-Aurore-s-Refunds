@@ -174,6 +174,10 @@ According to Ine's Fabre, the E-commerce product manager, her existing workload 
 THE CONFLICTS:
 As highlighted by Ine's Fabre, every department in the company ranging from finance to operations to product management all seem to do a good job of processing refunds for returned parcels. However, the fact that no single team owns or oversees the whole refunds process from start to finish makes customers wait longer than necessary.
 
+The customer support lead wishes that every refund should be paid the day the parcel arrives but the finance controller advocates for more regulatory checks and controls on higher refund amounts (often lasting days) before they are paid out. 
+
+The operations director wishes to stop growing the customer support line due to burgeoning costs whereas the customer support lead would like more support staff to cope with increased calls during peak periods.
+
 
 
 
