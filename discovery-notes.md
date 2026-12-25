@@ -148,7 +148,11 @@ Ine's Fabre: Nobody owns the whole refunds process journey from start to finish.
 THE CLAIMS:
 Camille Roux: A support contact costs about $6.50 per contact, all in. I will corroborate this claim by checking its veracity with David Morel, the Finance Controller.
 
-Camille Roux: Roughly about 15% of orders come back as returns. 
+Camille Roux: Roughly about 15% of orders come back as returns. I will confirm the authenticity of this claim by making further enquires on it with both warehouse managers at the Lyon and Lille Warehouse Branches. 
+
+Yann Le Goff: About one in fifteen returned parcels go on hold. Since its only a rough estimate, I will corroborate this claim by reaching out to both the operations director and the Lille warehouse Manager for their input.
+
+
 
 
 
