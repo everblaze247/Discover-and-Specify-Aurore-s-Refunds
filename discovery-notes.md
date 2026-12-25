@@ -169,7 +169,7 @@ According to Sarah Benali, the customer support lead, the reason for each custom
 
 According to David Morel, the financial controller, limited number of staff clerks on duty and the twice a week instead of single running of the payment files further slows down the refunds process.
 
-According to Ine's Fabre, the E-commerce product manager, her  existing workload influenced heavily by the upcoming mobile app launch leaves little or no room for accommodating a portal. 
+According to Ine's Fabre, the E-commerce product manager, her existing workload is heavily influenced by the upcoming mobile app launch leaves little or no room for accommodating a portal. 
 
 
 
