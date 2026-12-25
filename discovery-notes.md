@@ -156,6 +156,11 @@ Sarah Benali: About 30 where-is-my-refund contacts are received per day, with en
 
 David Morel: About About $481,416 in total was refunded last year for returns from post and store put together. I will verify this claim by digging further into the company's financial records especially its last audited financial documents.
 
+THE CONSTRAINTS:
+The operations director, Camille Roux will be questioned on whether there is a deadline set in stone that any approved project to tackle the delayed returns must respect.
+
+Also, according to Camile Roux, budgetary constraints are not set in stone either. A few thousands a year is realistic whereas anything over the top in cost estimates will have to wait to be factored into next year's company budget.
+
 
 
 
