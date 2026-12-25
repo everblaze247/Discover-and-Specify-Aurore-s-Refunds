@@ -161,6 +161,12 @@ The operations director, Camille Roux will be questioned on whether there is a d
 
 Also, according to Camile Roux, budgetary constraints are not set in stone either. A few thousands a year is realistic whereas anything over the top in cost estimates will have to wait to be factored into next year's company budget.
 
+According to Yann Le Goff, the Lyon warehouse manager, one constraint to faster inspection is the company's inability to hire additional temporary workers during the peak season to cope with increased volume of returned parcels.
+
+Also, Yann Le Goff mentioned that customer omitted details such as box contents and reason for its return makes the work of returned parcel inspection harder than it ought to be, thereby leading to more holds.
+
+
+
 
 
 
