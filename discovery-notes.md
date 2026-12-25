@@ -152,6 +152,12 @@ Camille Roux: Roughly about 15% of orders come back as returns. I will confirm t
 
 Yann Le Goff: About one in fifteen returned parcels go on hold. Since its only a rough estimate, I will corroborate this claim by reaching out to both the operations director and the Lille warehouse Manager for their input.
 
+Sarah Benali: About 30 where-is-my-refund contacts are received per day, with entire customer support team spending half their time on it. I will verify this claim by questioning several customer support team members at random to get their individual take on the issue.
+
+David Morel: About About $481,416 in total was refunded last year for returns from post and store put together. I will verify this claim by digging further into the company's financial records especially its last audited financial documents.
+
+
+
 
 
 
