@@ -184,7 +184,7 @@ ANSWERS TO OPEN QUESTIONS FROM BASELINE:
 Despite making significant headway in getting to the root causes of prolonged delays in processing customer refunds for returned parcels, the open questions encountered in the baseline are still open at this point.
 
 WHAT I WOULD ASK NEXT TIME:
-Some of the missed questions that I would ask next time include the following:
+
 A constraint question: I would have found it by asking about rules and deadlines.
 
 a delay question: I would have found it by asking about when it is worst, at the warehouse.
