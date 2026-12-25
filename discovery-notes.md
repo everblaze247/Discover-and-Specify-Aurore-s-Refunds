@@ -185,11 +185,11 @@ Despite making significant headway in getting to the root causes of prolonged de
 
 WHAT I WOULD ASK NEXT TIME:
 
-A constraint question: I would have found it by asking about rules and deadlines.
+A constraint question: I would have found it by asking the operations director about rules and deadlines.
 
-a delay question: I would have found it by asking about when it is worst, at the warehouse.
+a delay question: I would have found it by asking the Lyon warehouse manager about when it is worst, at the warehouse.
 
-a data issue question: I would have found it by asking about how the data is recorded.
+a data issue question: I would have found it by asking the customer support lead about how the data (reason for each contact) is recorded.
 
 
 
