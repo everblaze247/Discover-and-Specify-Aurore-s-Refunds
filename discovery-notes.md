@@ -180,6 +180,9 @@ The operations director wishes to stop growing the customer support line due to 
 
 The operations director is concerned about keeping any proposed project costs within budgetary limits but the warehouse manager at Lyon is advocating for the hiring of additional temporary staff during peak periods and increasing the staff headcount at Lille by at least one to cope with increased volume.
 
+ANSWERS TO OPEN QUESTIONS FROM BASELINE:
+Despite making significant headway in getting to the root causes of prolonged delays in processing customer refunds for returned parcels, the open questions encountered in the baseline are still open at this point.
+
 
 
 
