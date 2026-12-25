@@ -135,5 +135,14 @@ Most of the post ones. The label tool creates the return, so every post return h
 ## What I take from this
 The Findings:
 
+Sarah Benali: My team is inundated with as many as 30 where-is-my refund contacts a day, mostly by royalty members who buy and return items at higher volumes than other category of customers.
+
+David Morel: Higher value refunds (in excess of $500) needs to be personally reviewed by me and any future project proposal that doesn't include this step won't get my approval.
+
+Camille Roux: My gut instinct says customers who wait to get refunds do not come back, even though this scenario has not be empirically measured.
+
+Yann Le Goff: Hiring two temporary workers for the seasonal peak periods of December to January can make parcel inspections go faster than current rates.
+
+Ine's Fabre: Nobody owns the whole refunds process journey from start to finish. Each team does its part well and the customer is still made to wait.
 
 - 
