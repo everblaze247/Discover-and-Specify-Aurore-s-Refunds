@@ -88,6 +88,23 @@ The themes I will spend my six questions on: context, numbers, constraints, pain
 What I expect to hear from this person: I want his view on how the refund process can be improved, from a finance perspective.
 
 
+E-COMMERCE PRODUCT MANAGER:
+
+Specialized knowledge: Owns the returns page, the label tool and the mobile app. Also busy with the app launch..
+contribution to process: She heads the tech team that connects closely with the online customers.  
+claims and rules: She claims that most of the returned parcels by post were first initiated online.
+                  She claims that nobody owns the whole refund process journey. Each team does its part well and the customer still waits.
+                  She claims to have a mobile app ready for launch in the fourth quarter. However, a portal will be difficult to squeeze in. 
+                  As a rule, the e-commerce team owns the returns page on the website, the label tool that creates the return, and soon the mobile app. After the label is printed, it is now in hands of operations..
+
+What I need from this individual: I want her opinion on how online interaction with customers can aid in speeding up the refund process.
+
+Which open question from the baseline I will put to them, if any: what annoys you most about returns today?
+The themes I will spend my six questions on: context, numbers, constraints, pain, success.
+What I expect to hear from this person: I want her view on how refunds can be more streamlined online with technological aid, how her upcoming app rollout will speed up the refund process.
+
+
+
 
 
 
