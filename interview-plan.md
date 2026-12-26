@@ -25,10 +25,17 @@ Support Staff: involved in the day to day handling of refund contact calls. Repr
 
 THE PLAN: ONE BLOCK PER PERSON N THE KIT
 
-Chief Executive Officer (CEO): 
+OPERATIONS DIRECTOR: 
 
-What they know that nobody else does. Their part of the process, their numbers, their rules.
-What you need from them. Two or three things, written as outcomes: "the steps after inspection and how long each takes", not "ask about finance".
-Which open question from the baseline you will put to them, if any.
-The themes you will spend your six questions on. The kit groups questions by theme: context, pain, numbers, constraints, success. You cannot cover all five with everyone. Choose.
-What you expect to hear, in one line. Writing your guess down is how you notice later when an answer surprises you.
+Specialized knowledge:
+contribution to process:
+claims and rules:
+
+What I need from this individual: Two or three things, written as outcomes: "the steps after inspection and how long each takes", not "ask about finance".
+Which open question from the baseline I will put to them, if any:
+The themes I will spend my six questions on: context, numbers, constraints, success.
+The kit groups questions by theme: context, pain, numbers, constraints, success. You cannot cover all five with everyone. Choose.
+What I expect to hear from this person:
+, in one line. Writing your guess down is how you notice later when an answer surprises you.
+
+
