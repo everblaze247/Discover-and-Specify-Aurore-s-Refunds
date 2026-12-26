@@ -34,3 +34,12 @@ month	          per_day (refund contacts)
  All other months ranged from 6.8 to 12.7 refund contacts per day  (fallng fall below the 30 mark) except for the mont of August (21.1 refund contacts per day) which serves as an outlier.
 
  Verdict: Sarah Benali's claim of 30 refund contacts per day is above the estimated monthly range of 6.8 to 12.7 refund contacts per day excet for the unusual month of Augst with 21.1 daily refund contacts.
+
+ R2. Two people who want incompatible things:
+My notes may hold a conflict: two people who want incompatible things about how refunds are approved and paid, one of them with an amount in mind. Before I propose anything, I will first of all size both concerns as follows. 
+On the post refunds of 2025 (the five spellings, one return per order, as in the baseline): how many refunds and how much money sit above the amount I heard, and below it.
+
+Take for example, the conflict of who controls the payment of refunds, and who would want them paid faster?. David Morel, finance controller, reviews every refund over $500 himself and will not drop it: it answers an audit finding. 
+Sarah Benali wants every refund paid the day the parcel arrives, with no exceptions. I will Size both concerns with $500 as the amount.
+
+ Expected columns: band, refunds, refunds_pct, amount, amount_pct (2 rows). With the amount from your notes: 55 refunds above it, 1.7% of post refunds, and 10.5% of the money refunded by post (34,044.60 dollars).
