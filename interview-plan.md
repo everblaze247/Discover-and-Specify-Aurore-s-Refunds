@@ -27,15 +27,35 @@ THE PLAN: ONE BLOCK PER PERSON N THE KIT
 
 OPERATIONS DIRECTOR: 
 
-Specialized knowledge:
-contribution to process:
-claims and rules:
+Specialized knowledge: As the operations director, she is in charge of the overall operations strategy and direction of Aurore as a brand.
+contribution to process: She has the final say in greenlighting any project aimed at solving the refunds delay conundrum including budget and deadline.  
+claims and rules: She claims that slow refunds cost the business by alleging that customers who wait do not come back. However, there was no data to back up this assertion.
+                  She claims that a support contact costs the business about $6.50 per contact, all in and is contemplating cutting back the growth of the customer support line.
+                  She also claims that roughly 15% of orders come back, mostly by post to the warehouses or returned over the counter in store branches.
 
-What I need from this individual: Two or three things, written as outcomes: "the steps after inspection and how long each takes", not "ask about finance".
-Which open question from the baseline I will put to them, if any:
+What I need from this individual: I want an overview of the root cause of the problem in her own words. I also want her view on how much can be allocated as budget for any proposed soluton to the problem.
+
+Which open question from the baseline I will put to them, if any: How many returns do you handle?
 The themes I will spend my six questions on: context, numbers, constraints, success.
+What I expect to hear from this person: I expect a wholistic take on her approach to solving the refunds delay problem. As the operations director, the buck stops at her table.
+
+WAREHOUSE MANAGER, LYON:
+
+Specialized knowledge: As the operations director, she is in charge of the overall operations strategy and direction of Aurore as a brand.
+contribution to process: She has the final say in greenlighting any project aimed at solving the refunds delay conundrum including budget and deadline.  
+claims and rules: She claims that slow refunds cost the business by alleging that customers who wait do not come back. However, there was no data to back up this assertion.
+                  She claims that a support contact costs the business about $6.50 per contact, all in and is contemplating cutting back the growth of the customer support line.
+                  She also claims that roughly 15% of orders come back, mostly by post to the warehouses or returned over the counter in store branches.
+
+What I need from this individual: I want an overview of the root cause of the problem in her own words. I also want her view on how much can be allocated as budget for any proposed soluton to the problem.
+
+Which open question from the baseline I will put to them, if any: How many returns do you handle?
+The themes I will spend my six questions on: context, numbers, constraints, success.
+What I expect to hear from this person: I expect a wholistic take on her approach to solving the refunds delay problem. As the operations director, the buck stops at her table.
+
+
 The kit groups questions by theme: context, pain, numbers, constraints, success. You cannot cover all five with everyone. Choose.
-What I expect to hear from this person:
+
 , in one line. Writing your guess down is how you notice later when an answer surprises you.
 
 
