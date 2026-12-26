@@ -43,3 +43,18 @@ Take for example, the conflict of who controls the payment of refunds, and who w
 Sarah Benali wants every refund paid the day the parcel arrives, with no exceptions. I will Size both concerns with $500 as the amount.
 
  Expected columns: band, refunds, refunds_pct, amount, amount_pct (2 rows). With the amount from your notes: 55 refunds above it, 1.7% of post refunds, and 10.5% of the money refunded by post (34,044.60 dollars).
+
+ SQL QUERY
+ WITH r AS (
+SELECT * FROM returns
+WHERE id IN (SELECT MIN(id) FROM returns GROUP BY order_id)
+AND channel = 'post'
+AND LOWER(status) IN ('refunded', 'refund_done', 'refund done')
+)
+SELECT COUNT(*) AS refunds, ROUND(SUM(refund_amount), 2) AS amount FROM r;
+
+OUTPUT
+refunds	      amount
+3317	         325029.8
+
+ Asessing the ouput above shows that there is a total of 3317 refunds amounting in a total of $325029.8 refunded.
