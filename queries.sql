@@ -55,6 +55,6 @@ SELECT COUNT(*) AS refunds, ROUND(SUM(refund_amount), 2) AS amount FROM r;
 
 OUTPUT
 refunds	      amount
-3317	       325029.8
+3317	      325029.8
 
 Asessing the ouput above shows that there is a total of 3317 refunds amounting in a total of $325029.8 refunded.
