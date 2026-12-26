@@ -2,7 +2,7 @@ THE STAKEHOLDER MAP
 
                           LOW INTEREST                                                         HIGH INTEREST      
                           
-High Power         Chief Executive Officer, E-Commerce Product Manager                        Operations Director, Warehouse Managers, Financial COntroller 
+High Power         Chief Executive Officer, E-Commerce Product Manager                        Operations Director, Warehouse Managers, Finance COntroller 
 
 Low Power          Maintenance Coordinator                                                     Tenants, Support Staff
 
@@ -17,7 +17,7 @@ Maintenance Coordinator: runs the day to day maintenance activities at the compa
 
 Warehouse Managers: manages the individual warehouses on a day to day basis. Has high interest and high power. Reports to the operations director.
 
-Financial Controller: Oversees the entire finances of the company. Has high interest and high power and reports to the CEO.  
+Finance Controller: Oversees the entire finances of the company. Has high interest and high power and reports to the CEO.  
 
 Tenants: They are the most affected group in this situation but they have no direct say in the matter. Has high interest and low power.
 
@@ -63,13 +63,29 @@ contribution to process: She and her team takes the calls nobody else hears.
 claims and rules: She claims that her and her team receives about 30 where-is-my-refund calls per day, with half of total staff time dedicated to the calls.
                   She also claims that loyalty customers complain the most, compared to other types of customers.
                   She also claims that none of her team is unable to see the other stages of a refund process apart from the return created, received and refunded steps.
-                  As a rule, her support staff records the reason for each contact call, although during peak times, this rule is often skipped..
+                  As a rule, her support staff records the reason for each contact call, although during peak times, this rule is often skipped.
 
 What I need from this individual: I want her opinion on how she would do things differently to speed up the refund process.
 
 Which open question from the baseline I will put to them, if any: Are there refunds you cannot promise anything on?
 The themes I will spend my six questions on: context, numbers, constraints, pain, success.
 What I expect to hear from this person: I want her view of the different categories of customers they experience on a daily basis as customer support staff.
+
+
+FINANCE CONTROLLER:
+
+Specialized knowledge: He oversees the finances of the company and reports the numbers that matter to his superior, Laurent.
+contribution to process: He has protective controls in place to ensure extra vetting of customer refunds of higher values in excess of $500.  
+claims and rules: He claims that he has the oversight on all refunds over $500.
+                  He also claims to veto any proposal that strips him of his oversight review of refunds over $500 and the ability to confirm return of parcel before refund payment.
+                  He claims that about $481,416 was issued in refunds last year (2025), both post and store returns taken together. 
+                  As a rule, inspected refunds go into a payment file, to be run on Tuesdays and Fridays at ten in the morning, and the bank pays the next business day.
+
+What I need from this individual: I want his opinion as the man who holds the purse strings.
+
+Which open question from the baseline I will put to them, if any: why run payment files twice a week rather than once to increase speed?
+The themes I will spend my six questions on: context, numbers, constraints, pain.
+What I expect to hear from this person: I want his view on how the refund process can be improved, from a finance perspective.
 
 
 
