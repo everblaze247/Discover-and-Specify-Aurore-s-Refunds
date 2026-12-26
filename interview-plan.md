@@ -32,6 +32,7 @@ contribution to process: She has the final say in greenlighting any project aime
 claims and rules: She claims that slow refunds cost the business by alleging that customers who wait do not come back. However, there was no data to back up this assertion.
                   She claims that a support contact costs the business about $6.50 per contact, all in and is contemplating cutting back the growth of the customer support line.
                   She also claims that roughly 15% of orders come back, mostly by post to the warehouses or returned over the counter in store branches.
+                  As a rule, a big project solution has to wait for next year's budget and go to Laurent.
 
 What I need from this individual: I want an overview of the root cause of the problem in her own words. I also want her view on how much can be allocated as budget for any proposed soluton to the problem.
 
@@ -41,17 +42,18 @@ What I expect to hear from this person: I expect a wholistic take on her approac
 
 WAREHOUSE MANAGER, LYON:
 
-Specialized knowledge: As the operations director, she is in charge of the overall operations strategy and direction of Aurore as a brand.
-contribution to process: She has the final say in greenlighting any project aimed at solving the refunds delay conundrum including budget and deadline.  
-claims and rules: She claims that slow refunds cost the business by alleging that customers who wait do not come back. However, there was no data to back up this assertion.
-                  She claims that a support contact costs the business about $6.50 per contact, all in and is contemplating cutting back the growth of the customer support line.
-                  She also claims that roughly 15% of orders come back, mostly by post to the warehouses or returned over the counter in store branches.
+Specialized knowledge: As the warehouse manager of Lyon, he is in charge of the day to day warehouse operations at the Lyon branch.
+contribution to process: He overseas the inspection of returned parcels including deciding which ones to be placed on hold for further inspection.  
+claims and rules: He claims that one in every fifteen returned parcels go on hold, however this is his gut feeling not backed by any data.
+                  He claims that hiring two more temporary staff during the peak period of mid December to January makes the additional volume more bearable.
+                  He also claims that half of the parcels placed on holds are due to missing information on box content and reason for return.
+                  As a rule, when a returned parcel is received, the label is scanned, the parcel opened, the item checked against the order and marked as inspected. if in good condition, it goes back to stock.
 
-What I need from this individual: I want an overview of the root cause of the problem in her own words. I also want her view on how much can be allocated as budget for any proposed soluton to the problem.
+What I need from this individual: I want his opinion on how quickly a returned parcel can be inspected and what makes his job easier or more painful.
 
-Which open question from the baseline I will put to them, if any: How many returns do you handle?
-The themes I will spend my six questions on: context, numbers, constraints, success.
-What I expect to hear from this person: I expect a wholistic take on her approach to solving the refunds delay problem. As the operations director, the buck stops at her table.
+Which open question from the baseline I will put to them, if any: How many parcels go on hold?
+The themes I will spend my six questions on: context, numbers, constraints, pain, success.
+What I expect to hear from this person: I expect his opinion on how his warehouse is run on a daily basis and how it differs from its counterpart in Lille.
 
 
 The kit groups questions by theme: context, pain, numbers, constraints, success. You cannot cover all five with everyone. Choose.
