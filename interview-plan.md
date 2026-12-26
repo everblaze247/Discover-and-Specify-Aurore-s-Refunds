@@ -56,8 +56,22 @@ The themes I will spend my six questions on: context, numbers, constraints, pain
 What I expect to hear from this person: I expect his opinion on how his warehouse is run on a daily basis and how it differs from its counterpart in Lille.
 
 
-The kit groups questions by theme: context, pain, numbers, constraints, success. You cannot cover all five with everyone. Choose.
+CUSTOMER SUPPORT LEAD:
 
-, in one line. Writing your guess down is how you notice later when an answer surprises you.
+Specialized knowledge: As the warehouse manager of Lyon, he is in charge of the day to day warehouse operations at the Lyon branch.
+contribution to process: He overseas the inspection of returned parcels including deciding which ones to be placed on hold for further inspection.  
+claims and rules: He claims that one in every fifteen returned parcels go on hold, however this is his gut feeling not backed by any data.
+                  He claims that hiring two more temporary staff during the peak period of mid December to January makes the additional volume more bearable.
+                  He also claims that half of the parcels placed on holds are due to missing information on box content and reason for return.
+                  As a rule, when a returned parcel is received, the label is scanned, the parcel opened, the item checked against the order and marked as inspected. if in good condition, it goes back to stock.
+
+What I need from this individual: I want his opinion on how quickly a returned parcel can be inspected and what makes his job easier or more painful.
+
+Which open question from the baseline I will put to them, if any: How many parcels go on hold?
+The themes I will spend my six questions on: context, numbers, constraints, pain, success.
+What I expect to hear from this person: I expect his opinion on how his warehouse is run on a daily basis and how it differs from its counterpart in Lille.
+
+
+
 
 
