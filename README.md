@@ -12,4 +12,4 @@ On one hand, the customer support lead is concerned about making the speed of re
 
 What I propose is taking the middle ground, i.e. the best of both worlds from the two conflicting sides. I would implement a more robust and speedy refunds process while raising the minimum refund value that should be subjected to financial controller vetting to $2000 and above.
 
-Using this dual approach, returned parcels are inspected and refunded faster and only more expensive items need to be placed on hold for extra vetting by the financial controler.
+
