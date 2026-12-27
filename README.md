@@ -13,6 +13,7 @@ On one hand, the customer support lead is concerned about making the speed of re
 What I propose is taking the middle ground, i.e. the best of both worlds from the two conflicting sides. I would implement a more robust and speedy refunds process while raising the minimum refund value that should be subjected to financial controller vetting to $2000 and above.
 
 ## BACKLOG LINK
-A backlog of 6 stories have been created in individual cards (1 to 6) and can be found at this link: 
+A backlog of 6 stories have been created in individual cards (1 to 6) and can be found at this link: https://github.com/everblaze247/Discover-and-Specify-Aurore-s-Refunds/projects
+
 
 
