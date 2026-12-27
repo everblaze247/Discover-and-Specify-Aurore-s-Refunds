@@ -34,6 +34,15 @@ Scenario 1: After the single payment file run a week was implemented, there was 
 Scenario 2: Even after the move to a single payment file run a week, no noticeable increase in the speed of payment processing and subsequent bank refund was witnessed.  
 
 
+## OUT OF SCOPE
+
+Final budget allocation for the proposed project was omitted from the backlog as the operations director has not greenlit any budgetary allocation till date.
+
+Also the decision on whether a returns platform is needed or not has not been taken as at the time of the mobile app launch.
+
+
+
+
 
 
 
