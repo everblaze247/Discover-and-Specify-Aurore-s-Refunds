@@ -19,6 +19,16 @@ I Interviewed the five people who run an apparel retailer's refunds, each interv
 ## WHAT I FOUND:
 I tested what each of them told me against the data, and turn it into a requirements register and a backlog of user stories that someone else could build and test.
 
+David worked out the support contract cost to the company last year and it came out to be about $6.50 per contact, all in. This claim by Camille was confirmed by David.
+
+According to Camille, roughly fifteen percent of orders come back as returns. Most by post to Lyon or Lille, the rest over the counter in a store. The store ones are refunded on the spot, they are not the problem.
+
+According to Yann, roughly one in fifteen returned parcels go on hold. However, it is his gut feeling, not a verified fact.
+
+According to David, about $481,416 was refunded to customers last year for returned parcels, post and store returns taken together. This figure is verifiable from the company's last year audited finances.
+
+According to Ine's, a mobile app is being built to further enhance the customer return online experience. It is due for launch in the fourth quarter of this year. 
+
 ## CONFLICTS
 I am making a proposal on how to settle a potential conflict that arose between Sarah Benali, the Customer Support Lead and David Morel, the Financial Controller. Both individuals hold opposing views on how fast customer refunds should take once a parcel is returned.
 
@@ -32,6 +42,24 @@ What I propose is taking the middle ground, i.e. the best of both worlds from th
 
 ## BACKLOG LINK
 A backlog of 6 stories have been created in individual cards (1 to 6) and can be found at this link: https://github.com/everblaze247/Discover-and-Specify-Aurore-s-Refunds/projects
+
+## WHAT I WOULD ASK NEXT TIME:
+I would ask to verify how many of the return parcels actually go on hold. The warehouse manager made a guess at one in fifteen parcels but that has not been verified.
+
+I would also ask to get a numerical figure attached to the total returns that started online. The E-commerce product manager mentioned that most start o line but no figure was attached to it.
+
+ I would ask the finance controller if hiring more payment clerks to deal will running payment files will increase the pace of customer refunds.
+
+ ## DECISIONS
+ Early on in the interview planning stage, I planned to interview 6 stakeholders familiar with aurore business ventures with 30 minutes allocated to each interviewed individual with 6 questions asked, 5 minutes allotted per question.
+
+ I planned to interview the operations director first in order to get an overall wholistic view of the problem from an operations perspective. I followed u the first interview by interviewing the warehouse manager next.
+
+ The interview with the warehouse manager naturally led me to schedule the customer support lead as the next interviewee in order to get her perspective from the customer's angle.
+
+ The Finance controller was interviewed second to last because I needed to get more background information about the problem before asking questions about the numbers involved in the finance aspect.
+
+ I left the E-commerce Product Manager interview for last because she was the least involved with operations and only dealt with the online aspect of the customer refund process.
 
 
 
